@@ -75,3 +75,4 @@ The agent should then check the folder first, show what it found, and ask its fi
 |---|---|
 | `skill.md` | The blueprint skill itself. This is the file agents read |
 | `README.md` | This guide |
+| `examples/` | Filled example papers for a made up school attendance app, plus a guide that explains each paper. Start at [examples/README.md](examples/README.md) |
