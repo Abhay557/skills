@@ -32,15 +32,15 @@ Blueprint stops this by making the agent write things down first.
 |---|---|
 | `docs/decisions.md` | Every choice the user made, kept in order and never deleted |
 | `docs/glossary.md` | What each word means in this project |
-| `docs/BRD.md` | Why build it: problem, goals, limits, success |
-| `docs/MRD.md` | Market, users, rivals, and prices |
-| `docs/PRD.md` | What to build: users, features, and what is in or out of the first version |
-| `docs/FRD.md` | How each feature must behave, with numbers like `FR-001` |
-| `docs/SRS.md` | System behaviour and quality needs like speed and safety |
-| `docs/UIRD.md` | Screens, flows, and what each button does |
-| `docs/SDD.md` | Main parts of the system and how they talk to each other |
-| `docs/TSD.md` | Tools, languages, database, hosting, and safety choices |
-| `docs/RFC-001-name.md` | One big choice per file, agreed or rejected by the user |
+| `docs/BRD.md` (Business Requirements Document) | Why build it: problem, goals, limits, success |
+| `docs/MRD.md` (Market Requirements Document) | Market, users, rivals, and prices |
+| `docs/PRD.md` (Product Requirements Document) | What to build: users, features, and what is in or out of the first version |
+| `docs/FRD.md` (Functional Requirements Document) | How each feature must behave, with numbers like `FR-001` |
+| `docs/SRS.md` (System Requirements Specification) | System behaviour and quality needs like speed and safety |
+| `docs/UIRD.md` (User Interface Requirements Document) | Screens, flows, and what each button does |
+| `docs/SDD.md` (Software Design Document) | Main parts of the system and how they talk to each other |
+| `docs/TSD.md` (Technical Specification Document) | Tools, languages, database, hosting, and safety choices |
+| `docs/RFC-001-name.md` (Request for Comments) | One big choice per file, agreed or rejected by the user |
 | `docs/design.md` | Colours, fonts, sizes, and shared screen parts |
 | `docs/TERMS_OF_SERVICE.md` | Draft terms for users. Needs a lawyer to check |
 | `docs/PRIVACY_POLICY.md` | Draft privacy rules for personal data. Needs a lawyer to check |

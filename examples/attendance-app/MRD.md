@@ -8,7 +8,13 @@ Linked papers: BRD, PRD
 
 ## What this paper is
 
-Who will pay, who the rivals are, and what price might work. Facts and guesses must stay apart. A guess without a source is clearly marked below.
+**Full name:** Market Requirements Document. Short name: **MRD**.
+**What it means:** The paper that checks the market side: who will pay, what rivals exist, and what price might work.
+**Why it is used:** A good product can still fail if nobody will pay for it. This paper forces honest checks before money is spent. Facts and guesses are kept apart, so a guess is never treated as a fact later.
+**When it is made:** Before building, while the idea is still being tested.
+**Who reads it:** The owner and the agent. It feeds the PRD.
+**What it holds here:** School as buyer and teacher as user, how schools work today, price guesses marked as not checked, and the first schools to talk to.
+**Question it answers:** Is there a real market, and will people pay?
 
 ## 1. Who pays and who uses
 

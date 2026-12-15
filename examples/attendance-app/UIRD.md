@@ -7,7 +7,13 @@ Linked papers: FRD, design.md
 
 ## What this paper is
 
-Every screen, what each button does, and what empty or error screens say. Numbers here link to feature rules in FRD.
+**Full name:** User Interface Requirements Document. Short name: **UIRD**.
+**What it means:** The paper that lists every screen, what is on it, what each button does, and what empty or error screens say. Screens are numbered UI-001, UI-002, and so on.
+**Why it is used:** Screens are what users actually touch. Writing them down first stops each screen being invented on the spot during coding. Empty and error cases are covered too, which are the screens teams most often forget.
+**When it is made:** With the FRD, as soon as screens are needed.
+**Who reads it:** The designer, the developer, and the tester. Each UI number links back to an FR number in the FRD.
+**What it holds here:** Seven screens from login to export, the marking screen in detail, and a table of empty and error messages.
+**Question it answers:** What will the user see, and what happens when they tap it?
 
 ## 1. Screen list
 

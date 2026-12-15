@@ -7,7 +7,13 @@ Linked papers: UIRD, SRS quality needs
 
 ## What this paper is
 
-Shared look rules: colours, fonts, sizes, spacing, and ready made parts like buttons. Using these keeps every screen looking the same and saves design time.
+**Full name:** Design System. File name used here: **design.md**.
+**What it means:** One place that fixes the look: colours, fonts, text sizes, spacing, and ready made parts like buttons.
+**Why it is used:** Without it, every screen looks a little different and design time is wasted on small choices again and again. With it, a developer picks the ready made button and moves on. It also protects needs like "tap buttons at least 48 pixels high, so teachers can tap fast on a phone".
+**When it is made:** When screens are designed, before building many screens.
+**Who reads it:** The designer and every developer who makes screens.
+**What it holds here:** Six colours with their jobs, font sizes, shared parts like the count bar, and spacing rules.
+**Question it answers:** How should every screen look, so they all match?
 
 ## 1. Colours
 

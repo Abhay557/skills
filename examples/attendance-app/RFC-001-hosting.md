@@ -7,7 +7,13 @@ Linked papers: TSD section 1, SRS NFR-001 and NFR-006, decisions.md
 
 ## What this paper is
 
-One big choice written as a proposal. Options, good and bad points, then a decision. Write a new RFC file for each big choice. Naming: `RFC-001-short-name.md`, next `RFC-002-...`, and so on.
+**Full name:** Request for Comments. Short name: **RFC**.
+**What it means:** One big or unsure choice written as a proposal, before it is locked in. Each RFC gets its own file, named `RFC-001-short-name.md`, then `RFC-002-...`, and so on.
+**Why it is used:** Big choices are costly to undo. Writing the options with good and bad points first lets the owner and team argue about the choice on paper, not after money is spent. The word Comments means people are expected to read it and push back before it becomes Accepted.
+**When it is made:** Whenever a big choice comes up, like hosting, a database, or dropping a platform.
+**Who reads it:** The owner and developers. Its status moves from Draft to Accepted or Rejected.
+**What it holds here:** The hosting question, three options compared, and the sample decision: one small cloud server for version 1.
+**Question it answers:** What are the options for this big choice, and which one did we pick and why?
 
 ## 1. The question
 

@@ -8,7 +8,13 @@ Linked papers: BRD, FRD, UIRD, glossary
 
 ## What this paper is
 
-What to build. Users, the main flow, features, and clear lists of what is in and out of version 1. It does not say how the code works. That is in SDD and TSD.
+**Full name:** Product Requirements Document. Short name: **PRD**.
+**What it means:** The paper that says what the product will do for its users in the first version. It says what, not how.
+**Why it is used:** It is the agreement on scope. The in list gets built. The out list stops extra work from creeping in later. If a feature is not here, it does not get built until this paper changes.
+**When it is made:** After the BRD and MRD, once the problem and the market are clear.
+**Who reads it:** The whole team, the owner, and the agent. The FRD is written from it.
+**What it holds here:** Teacher and Admin users, the morning marking flow, five features numbered PR-001 to PR-005, the not in version 1 list, and success numbers.
+**Question it answers:** What exactly will version 1 do, and what will it not do?
 
 ## 1. Product in one line
 

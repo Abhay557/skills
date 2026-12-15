@@ -10,6 +10,25 @@ All example files are for one made-up project called **ClassMark**. It is a simp
 
 Using one same example project matters. You can see how a line in the BRD becomes a need in the PRD, then a numbered rule in the FRD, then a screen in the UIRD.
 
+## Full names: what each short name stands for
+
+| Short name | Full name | Why it is used, in one line |
+|---|---|---|
+| BRD | Business Requirements Document | Says why the project exists, before any building |
+| MRD | Market Requirements Document | Checks if people will pay, and who the rivals are |
+| PRD | Product Requirements Document | Says what version 1 will do, and what it will not do |
+| FRD (also FRS) | Functional Requirements Document | Exact rules for each feature, numbered |
+| SRS (also SRD) | System Requirements Specification | Whole system rules plus quality needs like speed and safety |
+| UIRD | User Interface Requirements Document | Every screen, button, and error message |
+| SDD | Software Design Document | Main parts of the system and how data moves |
+| TSD | Technical Specification Document (Tech Spec) | Tools, database, APIs, hosting, and safety settings |
+| RFC | Request for Comments | One big choice as a proposal to discuss before locking it in |
+| design.md | Design System | Colours, fonts, sizes, and shared parts so screens match |
+| decisions.md | Decisions Log | Every owner choice with date and reason, never deleted |
+| glossary.md | Glossary (word list) | One fixed meaning for each word in the project |
+| Terms | Terms of Service | Legal rules between the company and paying schools |
+| Privacy | Privacy Policy | What personal data is taken, why, and who sees it |
+
 ## Read the examples in this order
 
 | Order | File | What it is | Who reads it | When it is made |

@@ -5,7 +5,13 @@ Last changed: 2026-12-15
 
 ## What this paper is
 
-What each word means in this project. Every paper, screen, and code part must use these meanings. If a new word appears, add it here first.
+**Full name:** Glossary. Short name: **word list**.
+**What it means:** The list of words used in this project, each with one fixed meaning.
+**Why it is used:** To stop mix-ups. For example, in ClassMark the customer is always the school that pays. A teacher is never called a customer. If every paper, screen, and code part uses the same meanings, the agent and the team stop talking past each other.
+**When it is made:** Early in the project. A new word is added here first, before it is used anywhere else.
+**Who reads it:** Everyone on the team, and the agent.
+**What it holds here:** Teacher, Admin, School, Student, Class, Customer, User, Attendance day, and a few more, each in one line.
+**Question it answers:** What does this word mean in our project?
 
 | Word | Meaning in ClassMark |
 |---|---|

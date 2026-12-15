@@ -7,7 +7,13 @@ Linked papers: SDD, RFC-001-hosting, SRS
 
 ## What this paper is
 
-Tools and settings: language, database, API shapes, hosting, safety, and speed limits. If a tool choice is big or unsure, it is first written as an RFC.
+**Full name:** Technical Specification Document. Also called Tech Spec. Short name used here: **TSD**.
+**What it means:** The paper that fixes the tools and settings: programming language, database, API shapes, hosting, safety rules, and speed limits. An API is how the screens talk to the server.
+**Why it is used:** The SDD shows the shape of the system. This paper names the actual tools, so coding can start without arguing about tools each day. It also shows how safety needs from the SRS will be met.
+**When it is made:** Before coding, with the SDD. If a tool choice is big or unsure, it is first written as an RFC.
+**Who reads it:** Developers.
+**What it holds here:** React, Node.js with Express, and PostgreSQL with a reason for each, a short API list linked to FR numbers, safety rules, and size limits.
+**Question it answers:** Which tools and settings will we build with?
 
 ## 1. Tools chosen in this example
 

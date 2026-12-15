@@ -7,7 +7,13 @@ Linked papers: PRD numbers PR-001 to PR-005, UIRD screens
 
 ## What this paper is
 
-Exact rules for each feature, numbered. A developer builds only what has a number here. A tester checks the code against these numbers.
+**Full name:** Functional Requirements Document. Also called FRS. Short name used here: **FRD**.
+**What it means:** The exact rules for how each feature must behave, written as numbered lines like FR-001, FR-010, FR-020.
+**Why it is used:** The PRD says what features exist. This paper says precisely how each one behaves, including odd cases like no internet or a class with no students. A developer builds only what has a number here, and a tester checks the finished code against these numbers. That link is how you prove the code matches what was agreed.
+**When it is made:** After the PRD is agreed, before coding those features.
+**Who reads it:** Developers and testers, and the agent while building.
+**What it holds here:** Login rules, marking rules, admin rules, and odd cases, each with its own number.
+**Question it answers:** Exactly how must each feature behave?
 
 ## 1. Login rules
 

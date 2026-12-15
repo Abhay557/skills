@@ -7,7 +7,13 @@ Linked papers: PRIVACY_POLICY.md, SRS, decisions.md
 
 ## What this paper is
 
-Rules between the company and the school that pays. It covers sign up, payment, fair use, and ending the service. This sample shows the shape only, with short example lines.
+**Full name:** Terms of Service. Short name: **Terms**.
+**What it means:** The legal rules between the company and the school that pays: sign up, payment, fair use, and ending the service.
+**Why it is used:** It protects both sides. The school knows what it is paying for and what happens if it stops paying. The company knows it can stop misuse and how disputes are handled. Without it, every problem becomes a fight with no agreed rules.
+**When it is made:** Before users sign up or pay. The first version can be a draft, but real users should only join after a lawyer checks it.
+**Who reads it:** The owner, a lawyer, and later every school that signs up.
+**What it holds here:** Six short sample lines only, plus a list of things a lawyer must fix. This sample is not a real legal paper.
+**Question it answers:** What are the rules of using this service, for both sides?
 
 ## 1. Sample lines, not final law text
 

@@ -5,9 +5,13 @@ Last changed: 2026-12-15
 
 ## What this paper is
 
-Every choice the owner made, in date order. Notes are added at the bottom. Old notes are never deleted. If a choice changes, a new note says which old note it replaces.
-
-A new session reads this file first, before any other work.
+**Full name:** Decisions Log. Short name in this project: **decisions.md**.
+**What it means:** A dated list of every important choice the owner made, and why.
+**Why it is used:** So a new session or a new developer does not undo an old choice, or ask the same question again. If a choice changes later, a new note replaces the old one. Old notes are never deleted, so the reason for each change stays clear.
+**When it is made:** First paper of all, during the first questions. Then a new note is added every time a choice is made or changed.
+**Who reads it:** The agent reads it first at the start of every session, before any other paper. The owner and team read it too.
+**What it holds here:** DEC-2026-12-15-001 says schools pay and teachers use it. DEC-2026-12-15-002 says no parent app in version 1.
+**Question it answers:** What was decided, by whom, when, and why?
 
 ## DEC-2026-12-15-001: Schools pay, teachers use
 

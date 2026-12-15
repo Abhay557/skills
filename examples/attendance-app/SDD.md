@@ -7,7 +7,13 @@ Linked papers: TSD, RFC-001-hosting, FRD
 
 ## What this paper is
 
-Main parts of the system and how data moves between them. It does not fix tools or hosting. Those choices live in TSD and RFC files.
+**Full name:** Software Design Document. Short name: **SDD**.
+**What it means:** The paper that shows the main parts of the system and how data moves between them.
+**Why it is used:** It lets everyone agree on the shape of the system before code locks that shape in. Changing a drawing is cheap. Changing built code is not. It also records design choices, like "one attendance day per class per date is a hard rule", so nobody breaks them by accident.
+**When it is made:** Before coding the main parts.
+**Who reads it:** Developers, especially a new developer joining later.
+**What it holds here:** Four main parts, six steps of data flow for marking, the data groups, and main design choices. It does not fix tools. Tools are in TSD.
+**Question it answers:** What are the main parts, and how do they work together?
 
 ## 1. Main parts
 

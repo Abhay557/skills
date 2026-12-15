@@ -8,7 +8,13 @@ Linked papers: MRD, PRD, decisions.md
 
 ## What this paper is
 
-Why build it. The problem, the goals, the limits, and what success means. It does not describe screens or code.
+**Full name:** Business Requirements Document. Short name: **BRD**.
+**What it means:** The paper that says why the project exists, in business words. Not in code words.
+**Why it is used:** So everyone agrees on the problem, the goals, and the limits before any building starts. Without it, people build the wrong thing, or the right thing for the wrong reason.
+**When it is made:** At the start, after asking the owner why they want this project.
+**Who reads it:** The owner, the team, and the agent. It is the top paper. Other papers follow from it.
+**What it holds here:** The problem of paper registers (BR-001), who is involved, four goals with numbers, budget and time limits, and what is out of scope.
+**Question it answers:** Why are we building this at all?
 
 ## 1. The problem
 

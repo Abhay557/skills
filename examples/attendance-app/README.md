@@ -5,7 +5,13 @@ Last changed: 2026-12-15
 
 ## What this paper is
 
-A list of the papers in this example folder. Keep this list up to date in a real project so anyone can find the right paper fast.
+**Full name:** Documents Index. File name: **README.md** inside the docs folder.
+**What it means:** A simple list of all papers in the folder, with each paper's status, version, and last changed date.
+**Why it is used:** When papers grow to ten or more, nobody remembers which file is current. This list is the map. A new session reads it to find the right paper fast, and to spot a paper that is old or still a draft.
+**When it is made:** With the first papers, and updated every time a paper changes status or version.
+**Who reads it:** Everyone, including the agent at the start of a session.
+**What it holds here:** One row per example paper, all marked draft, dated 2026-12-15.
+**Question it answers:** What papers exist, and which ones are current?
 
 | File | Paper | Status | Version | Last changed |
 |---|---|---|---|---|

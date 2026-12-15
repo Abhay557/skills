@@ -7,7 +7,13 @@ Linked papers: SRS NFR-005, TERMS_OF_SERVICE.md
 
 ## What this paper is
 
-What personal data is taken, why, who sees it, and how long it is kept. Student names are personal data, so this paper matters even in version 1.
+**Full name:** Privacy Policy. Short name: **Privacy**.
+**What it means:** The paper that says what personal data is taken, why it is taken, who can see it, and how long it is kept. Personal data means anything that can identify a person, like a name or a mobile number.
+**Why it is used:** Users have a right to know what happens to their data, and in many places the law requires this paper. In ClassMark it matters a lot, because student names are personal data of children, even in version 1.
+**When it is made:** As soon as the product takes any personal data. Draft early, lawyer check before launch.
+**Who reads it:** The owner, a lawyer, school staff, and parents later.
+**What it holds here:** A table of the four data types taken, who sees each one, sample rules, and a list lawyers must fix. This sample is not a real legal paper.
+**Question it answers:** What data do you take from us, and what do you do with it?
 
 ## 1. Data taken in this example
 

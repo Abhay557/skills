@@ -7,7 +7,13 @@ Linked papers: FRD, TSD
 
 ## What this paper is
 
-How the whole system must behave, and quality needs like speed, safety, and privacy. Feature steps live in FRD. This paper covers needs that apply to the whole product.
+**Full name:** System Requirements Specification. Also called SRD. Short name used here: **SRS**.
+**What it means:** Rules for the whole system, plus quality needs. Quality needs are things like speed, safety, privacy, and ease of use. They are numbered NFR-001, NFR-002, and so on.
+**Why it is used:** Features can all work and the product can still be bad: too slow on a cheap phone, unsafe, or hard to read. This paper catches those needs early, with targets that can be tested, like "marking screen loads in under 3 seconds".
+**When it is made:** With the FRD, for any real product that will be used by real people.
+**Who reads it:** Developers and testers. The TSD must show how each target will be met.
+**What it holds here:** Whole system rules SRS-001 to SRS-003, seven quality needs NFR-001 to NFR-007, and size limits for version 1.
+**Question it answers:** How well must the system work, not just what must it do?
 
 ## 1. System behaviour
 
