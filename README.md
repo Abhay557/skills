@@ -34,6 +34,7 @@ Blueprint stops this by making the agent write things down first.
 | `docs/glossary.md` | What each word means in this project |
 | `docs/BRD.md` (Business Requirements Document) | Why build it: problem, goals, limits, success |
 | `docs/MRD.md` (Market Requirements Document) | Market, users, rivals, and prices |
+| `docs/validation-feedback.md` | Optional India simulated feedback counts. Made up expert agents, not real interviews |
 | `docs/PRD.md` (Product Requirements Document) | What to build: users, features, and what is in or out of the first version |
 | `docs/FRD.md` (Functional Requirements Document) | How each feature must behave, with numbers like `FR-001` |
 | `docs/SRS.md` (System Requirements Specification) | System behaviour and quality needs like speed and safety |

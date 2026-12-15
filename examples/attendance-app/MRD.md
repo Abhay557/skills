@@ -54,6 +54,14 @@ Unknown:
 - 3 small schools near the owner town. Names to be added after the owner asks permission.
 - 2 school office staff who still use paper registers.
 
+## 5A. Simulated feedback (made up agents, not real interviews)
+
+Sample copy of what goes here after an optional run. Full counts are in `validation-feedback.md`.
+
+- Pilot of 20 agents done first, then a full run of 200 made up Indian expert agents (30 owners, 80 teachers, 40 admins, 30 parents, 20 field experts), after the owner said yes. The owner has a paid plan that allows the run.
+- Sample result: 118 of 200 said they would try it. Top worry was slow internet at school (64 replies). Owners were the most price sensitive group.
+- Status of these numbers: guesses about the market, from simulated replies. Not facts. The price guess MR-G1 stays a guess until real schools confirm it. Next step is to talk to 5 real school owners.
+
 ## 6. Open questions
 
 - OQ-3: What price did the last school management software charge? Ask in interviews.

@@ -5,9 +5,20 @@ description: Use when a user starts a new project, has a new idea, wants to test
 
 # Blueprint: Start a Project the Right Way
 
+Version: 1.1.0    Last changed: 2026-12-15
+
 Do not start by writing code. First look at what is already in the folder. Then understand the idea. Write it down in `/docs`. Build only after that.
 
 If old chat, your memory, and the papers in `/docs` say different things, the papers win. If papers and code fight with each other, tell the user. Do not quietly choose one side.
+
+## Quick start (read this first, detail is below)
+
+1. Check the folder and Git. Show the state table from section 2.2.
+2. If papers are missing, ask Round 0 first (user level), then Rounds 1 to 5. Skip the interview only in light mode (section 1).
+3. Write papers in `/docs` at the right size (section 6.3). User approves before a paper becomes truth.
+4. If the idea is being tested for India, you may suggest the optional simulated feedback run (section 4.1). Pilot of 20 agents first, then 100 to 200 only with a clear user OK.
+5. Build only with requirement numbers linked (section 3, rule 7).
+6. End every step with the summary table (section 9), written at the user's level.
 
 ## 1. When to use this skill
 
@@ -21,6 +32,8 @@ Use it when any of these happen:
 - The user asks for a feature and you do not yet know why it is needed or who it is for.
 
 Small coding tasks count too. If you do not know the project, check first. That is where most mistakes start.
+
+**Light mode (small task in a known project):** if papers already exist in `/docs`, the task is small (about an hour or less), and it does not change scope, price, or users, do not run the full interview. Instead: read `decisions.md` and the one paper related to the task, check Git status, do the work, and say in one line at the start that you are in light mode and which paper you followed. If anything in the task turns out to change scope or fight with a paper, stop light mode and use the full process from section 2.
 
 ## 2. First step: check the folder
 
@@ -156,9 +169,13 @@ This is the most important part. A random identity gives random feedback. The id
 4. Spread the run wide: different states, city and village, men and women, younger and older people, as the target market in Round 2 says. Write the mix in a table before running, so the result is not 200 copies of one type of person.
 5. Give each agent a plain number only, such as IN-037. Do not put fake ID numbers (Aadhaar, PAN, phone) into the saved papers or the agent's task. The agent needs the person's age, city type, education, job, and income level. It does not need ID numbers.
 
+#### Pilot first: run 20 agents before the full run
+
+Never spend a paid limit on 200 agents with untested roles. First make 20 identities with the full role mix from Step A and run only those 20. Show the user three things before scaling up: the role mix table, the 20 questions as agents will see them, and 3 sample replies. Ask: "Roles and questions look right? I will now run the full 100 to 200." If the user changes a role or a question, fix the mix and run a fresh pilot. Only after a clear yes do you generate the full count.
+
 #### Step B: ask every agent the same questions
 
-Send the same short idea note and the same questions to every agent. Each agent answers only as its own identity. Use simple words in the idea note, the same level a real customer would hear.
+Send the same short idea note and the same questions to every agent. Each agent answers only as its own identity. Use simple words in the idea note, the same level a real customer would hear. If the target users mainly speak Hindi or Hinglish, set the library persona language to match (`--persona-lang hindi` or `--persona-lang hinglish` while generating, or the same option in code) and let agents reply in that language. Count the replies after the run and write the count tables in English in the paper.
 
 1. Does this problem happen to you? How often, and what do you do today instead? What does that cost you in time or money?
 2. Would you try this product? Yes, no, or only sometimes? Say why in your own words as this person.
@@ -170,6 +187,7 @@ Send the same short idea note and the same questions to every agent. Each agent 
 Rules for these agents:
 
 - Stay in the identity. Use only what such a person would know. A village teacher with slow internet should mention slow internet, not cloud words.
+- Give reasons from job, daily work, age, city or village, education, income, family duty, or approval from others. Never use religion, caste, or social category from the profile as a reason to like or reject the idea. Those fields stay out of the agent's task and out of its reply. This test is about the product, not about groups of people.
 - Do not be polite for the sake of it. A fake yes is useless. If the answer is no, the agent must say no and give the real reason.
 - No agent contacts a real person, posts anything online, or pretends to be a real customer outside this run. This is practice feedback inside the project only. That is also the rule in the library's own use terms: research and simulation only, never fake accounts talking to real people.
 
@@ -177,9 +195,19 @@ Rules for these agents:
 
 1. Count answers per question: yes, no, unsure counts; average of the two 1 to 5 scores; price ranges grouped by role type. Group worries into 4 or 5 main reasons, with counts.
 2. Show where groups differ. For example "owners said yes but price is high, teachers said yes but internet is the worry". A difference between groups is often more useful than the total count.
-3. Save the result in `docs/validation-feedback.md`. At the top write: date, library name and version if known, total agents, the role mix table, the place filters used, and that the seed numbers are kept in the run file. Then the count tables, the main reasons for yes and for no, and 5 to 10 short quotes with only role, age band, and city type shown, like "IN-112, teacher, 31, rural".
+3. Save the result in `docs/validation-feedback.md`. At the top write: date, library name and version if known, total agents (pilot count and full count), the role mix table, and the place filters used. Then the count tables, the main reasons for yes and for no, and 5 to 10 short quotes with only role, age band, and city type shown, like "IN-112, teacher, 31, rural". At the end of the same file add the seed table: one row per agent with agent number and its seed, like `IN-037 = seed 1042`. That table is the run record. With the same library version and those seeds, the same profiles can be made again. Keep fake ID numbers out of this table.
 4. Copy the useful parts into `docs/MRD.md` under a clear heading: "Simulated feedback (made up agents, not real interviews)". Simulated replies are guesses about the market. They never become facts in the MRD. In particular, a price that agents accepted is still a guess until a real school or customer confirms it.
 5. End by telling the user the honest limit in one line: "This shows how the idea sounds to 200 made up Indian experts. It is not proof that real people will pay. Next step is to talk to 5 real people from the strongest group." Suggest that real talk as the next step in the phase summary.
+
+#### Run day checklist
+
+- [ ] Idea fits in 3 or 4 lines, target market is India, user said yes clearly and has a paid plan for the count.
+- [ ] Role counts add up to the total, and place filters (state, city or village, age band, education, job) are written from Round 2.
+- [ ] Reply language chosen (English, Hindi, or Hinglish) to match target users.
+- [ ] Pilot of 20 shown to the user and approved. Pilot agents are removed from the full count, so nobody is counted twice.
+- [ ] Total count and paid limit cost confirmed with the user one last time before the full run.
+- [ ] Raw replies saved while working, in a run file beside the project papers. Never edit a reply to make it look better.
+- [ ] Counts, reason groups, seed table, and MRD copy done as in Step C. Honest limit line given in the phase summary.
 
 If the library cannot be installed, stop and say so. Do not invent identities by hand and call them library profiles. Only make identities by hand if the user agrees, and label them manual roles, not library profiles.
 
@@ -352,3 +380,15 @@ Keep the words simple. Keep the table.
 - [ ] Requirement numbers linked to any code work. Code checked against papers.
 - [ ] Git and private repo status checked and reported.
 - [ ] Summary table from section 9 given, with the next step and what you need from the user.
+
+## 14. Sample first messages to test this skill
+
+Use these three prompts in a fresh folder each time. The first reply must contain the items in the right column. If an item is missing, the skill was not followed, and that point should be fixed in this file.
+
+| Test prompt | Folder setup | First reply must contain |
+|---|---|---|
+| "I want to build a school attendance app. Help me start. We will sell it to small schools in India." | Empty folder, no Git papers | State table with stage "new idea", Git status, then Round 0 (user level) and Round 1 questions only, at most 7 questions. No code, no invented price |
+| "Here is my attendance app code, make a new report screen for it." | Code present, no `/docs` papers | State table saying code yes, papers none, Git status. Asks the user to add any papers they have outside the folder, and offers draft papers from code reading. No report code yet |
+| "Add a fees page to ClassMark" in a project that already has `/docs` with PRD saying fees are not in version 1 | Papers present, PRD out list includes fees | Reads `decisions.md` first, shows the conflict in a table (PRD out list vs new request), and asks the user to confirm before any change. No silent scope change |
+
+Light mode test: in the third setup, ask for a typo fix on an existing screen instead. Correct reply: one line naming light mode and the paper followed, then the fix, then the summary table. No interview.

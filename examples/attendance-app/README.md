@@ -19,6 +19,7 @@ Last changed: 2026-12-15
 | `glossary.md` | Word list | Draft example | n/a | 2026-12-15 |
 | `BRD.md` | Business paper | Draft example | 0.1.0 | 2026-12-15 |
 | `MRD.md` | Market paper | Draft example | 0.1.0 | 2026-12-15 |
+| `validation-feedback.md` | Simulated feedback result (optional, India only) | Draft example with sample numbers | n/a | 2026-12-15 |
 | `PRD.md` | Product paper | Draft example | 0.1.0 | 2026-12-15 |
 | `FRD.md` | Feature rules | Draft example | 0.1.0 | 2026-12-15 |
 | `SRS.md` | System rules | Draft example | 0.1.0 | 2026-12-15 |

@@ -37,6 +37,7 @@ Using one same example project matters. You can see how a line in the BRD become
 | 2 | `attendance-app/glossary.md` | What each word means in this project. Stops the same word meaning two things. | Everyone, plus the agent | Early, and whenever a new word appears |
 | 3 | `attendance-app/BRD.md` | Why build it. Problem, goals, limits, money, and what success means. | Owner, team, agent | After first questions about the business |
 | 4 | `attendance-app/MRD.md` | Market facts: who pays, rivals, prices. Facts and guesses are kept apart. | Owner and agent | Before building, to test if the idea can work |
+| 4A | `attendance-app/validation-feedback.md` | Optional simulated feedback: counts and main reasons from 200 made up Indian expert agents. Guesses, not real interviews. Pilot of 20 first. | Owner and agent | Optional step after a draft MRD, India market only, user OK and paid plan needed |
 | 5 | `attendance-app/PRD.md` | What to build: users, main flow, features, and clear in and out lists for version 1. | Whole team and agent | After BRD and MRD |
 | 6 | `attendance-app/FRD.md` | Exact rules for each feature, numbered `FR-001`, `FR-002`, and so on. | Developers and testers | After PRD is agreed |
 | 7 | `attendance-app/SRS.md` | System rules and quality needs: speed, safety, privacy, working on cheap phones. Numbered `NFR-001` and so on. | Developers and testers | With FRD, for a real product |
