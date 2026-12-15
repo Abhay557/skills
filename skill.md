@@ -1,6 +1,6 @@
 ---
 name: blueprint
-description: Use when a user starts a new project, has a new idea, wants to test an idea, makes a prototype or first version, or continues old project work. First check all files in the folder and Git status. Find papers like PRD and BRD. If papers are missing, ask simple questions about the idea, users, market, money, place, and rules. Ask about the user's age (if they want to say), studies, and technical knowledge so you can explain at their level. Then write papers in /docs. These papers decide what is true. Never mix facts from different papers. Check Git and use a private repo. After each step, give a short summary in a table.
+description: Use when a user starts a new project, has a new idea, wants to test an idea, makes a prototype or first version, or continues old project work. First check all files in the folder and Git status. Find papers like PRD and BRD. If papers are missing, ask simple questions about the idea, users, market, money, place, and rules. Ask about the user's age (if they want to say), studies, and technical knowledge so you can explain at their level. Then write papers in /docs. These papers decide what is true. Never mix facts from different papers. Check Git and use a private repo. After each step, give a short summary in a table. When validating an idea for the India market, it may suggest an optional run of 100 to 200 made up Indian expert agents using the indian-fakedata library, only if the user has a paid plan that allows it.
 ---
 
 # Blueprint: Start a Project the Right Way
@@ -131,6 +131,58 @@ Do not guess skill from age. Do not save age or studies in project files unless 
 - Must it be easy for older people, children, or people who cannot see well?
 - Any stack, hosting, or services that must be used, or should you suggest them? If you suggest them, explain the choice later in `TSD` or an `RFC`.
 
+### 4.1 Optional: simulated feedback system for testing an idea (India market only)
+
+When you are validating an idea, you may suggest this system. It is optional. Never run it without asking the user first.
+
+What it is, in simple words: the agent starts about 100 to 200 agents. Each agent gets one made up Indian identity from the library at https://github.com/Abhay557/indian-fakedata (package name `indian-fakedata` on PyPI, or `@abhay557/indian-fakedata` on npm). Each agent then gives feedback on the idea as that person. The agent collects all replies and counts them.
+
+Why the library fits: it makes fake Indian profiles where the parts fit together, such as name, state, language, education, job, and income. It also has a ready made identity prompt for each profile (`generatePersona` in code, or `--persona` while using the CLI). That prompt tells an agent who it is, so the agent can answer as that person. Keep the `synthetic: true` mark on every profile, and keep each profile's seed number so the same run can be repeated later.
+
+Only use this system when all four checks pass:
+
+1. The user is validating an idea, and the problem is clear enough to explain in 3 or 4 lines: what the product is, who it is for, and a rough price guess if any.
+2. The target market is India. This library makes Indian profiles only. If the market is another country, do not use it. Say so in one line and move on.
+3. The user has a paid plan or an agent subscription that can run many agents. Ask this directly: "Do you have a paid plan that lets me run 100 to 200 agents? It will use part of your limit and take some time." Do not assume. If the answer is no, or you do not know, do not run it. You may offer a small fallback instead: act out 10 to 20 roles one by one in this same chat, and label it clearly as a small sample.
+4. Your tools can actually start that many agents. If they cannot, say so honestly. Do not write 200 replies yourself in one voice and call it a run.
+
+#### Step A: make expert identities that fit the field
+
+This is the most important part. A random identity gives random feedback. The identity must fit the field the idea is being tested in.
+
+1. From the BRD and draft PRD, write 3 to 6 role types. Roles must come from the idea's own field (its industry). Mix buyers, daily users, and field experts. For example, a school attendance app: school owner who pays, school admin, class teacher, parent, and a person who sells software to schools. A loan app for shops: kirana shop owner, bank loan officer, a salaried person who took a loan, and a shop accountant. Fix the share of each role before generating, for example 30 owners, 80 teachers, 40 admins, 30 parents, 20 experts, for a run of 200.
+2. Generate profiles with the library using filters from Round 2: state or region of the target market, urban or rural, age range, education level, and job type where the library supports it. Use the persona prompt from the library for each profile.
+3. Add the expert role on top of the library profile, and check the two fit together. A 24 year old profile with low income cannot be a school owner of 15 years. An expert role must match the profile's age, education, and income. If they clash, generate a new profile with a new seed. Never force a role onto a profile that cannot hold it.
+4. Spread the run wide: different states, city and village, men and women, younger and older people, as the target market in Round 2 says. Write the mix in a table before running, so the result is not 200 copies of one type of person.
+5. Give each agent a plain number only, such as IN-037. Do not put fake ID numbers (Aadhaar, PAN, phone) into the saved papers or the agent's task. The agent needs the person's age, city type, education, job, and income level. It does not need ID numbers.
+
+#### Step B: ask every agent the same questions
+
+Send the same short idea note and the same questions to every agent. Each agent answers only as its own identity. Use simple words in the idea note, the same level a real customer would hear.
+
+1. Does this problem happen to you? How often, and what do you do today instead? What does that cost you in time or money?
+2. Would you try this product? Yes, no, or only sometimes? Say why in your own words as this person.
+3. Would you pay for it? If yes, how much per month feels right, and who would pay, you or someone else? If no, say no clearly.
+4. What is your biggest worry? Price, trust, internet, language, privacy, approval from your boss or family, or something else?
+5. What one change would make you say yes?
+6. Give two numbers from 1 to 5: how useful is this to you, and how likely are you to pay.
+
+Rules for these agents:
+
+- Stay in the identity. Use only what such a person would know. A village teacher with slow internet should mention slow internet, not cloud words.
+- Do not be polite for the sake of it. A fake yes is useless. If the answer is no, the agent must say no and give the real reason.
+- No agent contacts a real person, posts anything online, or pretends to be a real customer outside this run. This is practice feedback inside the project only. That is also the rule in the library's own use terms: research and simulation only, never fake accounts talking to real people.
+
+#### Step C: count the replies and write them down
+
+1. Count answers per question: yes, no, unsure counts; average of the two 1 to 5 scores; price ranges grouped by role type. Group worries into 4 or 5 main reasons, with counts.
+2. Show where groups differ. For example "owners said yes but price is high, teachers said yes but internet is the worry". A difference between groups is often more useful than the total count.
+3. Save the result in `docs/validation-feedback.md`. At the top write: date, library name and version if known, total agents, the role mix table, the place filters used, and that the seed numbers are kept in the run file. Then the count tables, the main reasons for yes and for no, and 5 to 10 short quotes with only role, age band, and city type shown, like "IN-112, teacher, 31, rural".
+4. Copy the useful parts into `docs/MRD.md` under a clear heading: "Simulated feedback (made up agents, not real interviews)". Simulated replies are guesses about the market. They never become facts in the MRD. In particular, a price that agents accepted is still a guess until a real school or customer confirms it.
+5. End by telling the user the honest limit in one line: "This shows how the idea sounds to 200 made up Indian experts. It is not proof that real people will pay. Next step is to talk to 5 real people from the strongest group." Suggest that real talk as the next step in the phase summary.
+
+If the library cannot be installed, stop and say so. Do not invent identities by hand and call them library profiles. Only make identities by hand if the user agrees, and label them manual roles, not library profiles.
+
 ## 5. What to do based on what you found
 
 ### 5A. New idea, no code and no papers
@@ -161,6 +213,7 @@ Use only the file names in this list. Do not create two files that say the same 
 | `docs/glossary.md` | Word list | What each word means in this project | Always |
 | `docs/BRD.md` | Business paper | Why build this: problem, people involved, goals, limits, what success means | Any project with a business goal |
 | `docs/MRD.md` | Market paper | Market, users, rivals, prices. Keep facts and guesses apart | Before building, to test the idea |
+| `docs/validation-feedback.md` | Simulated feedback result | Counts and main reasons from an optional run of 100 to 200 made up Indian expert agents (section 4.1). Results are guesses, not real interviews | Only when validating an India market idea and the user agrees to the run |
 | `docs/PRD.md` | Product paper | What we build: users, problem, features, in and out lists, success numbers | Always. A short version is fine for prototypes |
 | `docs/FRD.md` | Feature requirements, also called FRS | How each feature must behave, numbered `FR-001` and so on, including odd cases | When features are written down |
 | `docs/SRS.md` | System requirements, also called SRD | How the system must behave, plus quality needs such as speed, safety, privacy, and ease of use, numbered `NFR-001` and so on | When building a real product |
@@ -229,7 +282,7 @@ Do this for every project and at the start of every session.
 |---|---|---|
 | 0. Check the folder | Section 2 checks, first table, Git check | User agrees with what you found |
 | 1. Ask questions | Section 4 rounds, user level first | User agrees with your summary and unknown list |
-| 2. Why and market | Draft `BRD.md` and `MRD.md` | User approves goals and limits |
+| 2. Why and market | Draft `BRD.md` and `MRD.md`. Optional India simulated feedback run (section 4.1) before the MRD is approved | User approves goals and limits |
 | 3. Product | Draft `PRD.md` and `glossary.md` | User approves in and out lists and success numbers |
 | 4. Details | `FRD.md`, `SRS.md`, `UIRD.md` | User has checked the numbered requirements |
 | 5. Design and tech | `design.md`, `SDD.md`, `TSD.md`, RFC files | User accepts the tools and structure |
@@ -292,6 +345,7 @@ Keep the words simple. Keep the table.
 ## 13. Check before you finish a step
 
 - [ ] Folder and Git checked. Project stage stated only from proof.
+- [ ] If validating an India market idea: simulated feedback run (section 4.1) suggested, run only with user's clear OK and a paid plan that can run many agents, results saved as guesses in `validation-feedback.md` and MRD, never as facts.
 - [ ] Papers for this task read, decisions first, or written as drafts in `/docs`.
 - [ ] User level known, and the summary written at that level.
 - [ ] Choices written in `decisions.md`. Unknowns written down, not invented.
