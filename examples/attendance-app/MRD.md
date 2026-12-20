@@ -2,9 +2,10 @@
 
 Status: Draft example
 Version: 0.1.0
-Last changed: 2026-12-15
+Last changed: 2026-12-20
 Source: Owner answers and guesses on 2026-12-15. Nothing here is checked yet.
-Linked papers: BRD, PRD
+Linked papers: BRD, PRD, validation-feedback.md
+Open questions: listed at the end of this paper
 
 ## What this paper is
 
@@ -13,12 +14,12 @@ Linked papers: BRD, PRD
 **Why it is used:** A good product can still fail if nobody will pay for it. This paper forces honest checks before money is spent. Facts and guesses are kept apart, so a guess is never treated as a fact later.
 **When it is made:** Before building, while the idea is still being tested.
 **Who reads it:** The owner and the agent. It feeds the PRD.
-**What it holds here:** School as buyer and teacher as user, how schools work today, price guesses marked as not checked, and the first schools to talk to.
+**What it holds here:** School as customer and teacher as user, how schools work today, price guesses marked as not checked, and the first schools to talk to.
 **Question it answers:** Is there a real market, and will people pay?
 
 ## 1. Who pays and who uses
 
-- Buyer: small private schools, about 200 to 800 students.
+- Customer: small private schools, about 200 to 800 students.
 - Daily user: class teacher, mostly on an Android phone.
 - Admin user: office staff on a computer for setup and reports.
 - Business type: B2B. The school pays, teachers use it. See DEC-2026-12-15-001.

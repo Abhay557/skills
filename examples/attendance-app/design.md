@@ -2,8 +2,10 @@
 
 Status: Draft example
 Version: 0.1.0
-Last changed: 2026-12-15
+Last changed: 2026-12-20
+Source: UIRD screens, SRS quality needs NFR-002 and NFR-003
 Linked papers: UIRD, SRS quality needs
+Open questions: listed at the end of this paper
 
 ## What this paper is
 

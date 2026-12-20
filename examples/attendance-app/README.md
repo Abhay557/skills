@@ -1,7 +1,10 @@
 # ClassMark Example Papers: List
 
 Status: Draft example set
-Last changed: 2026-12-15
+Last changed: 2026-12-20
+Source: All papers in this example folder
+Linked papers: `../README.md` (examples guide)
+Open questions: none kept in this file. Each paper keeps its own list at its end
 
 ## What this paper is
 
@@ -10,26 +13,26 @@ Last changed: 2026-12-15
 **Why it is used:** When papers grow to ten or more, nobody remembers which file is current. This list is the map. A new session reads it to find the right paper fast, and to spot a paper that is old or still a draft.
 **When it is made:** With the first papers, and updated every time a paper changes status or version.
 **Who reads it:** Everyone, including the agent at the start of a session.
-**What it holds here:** One row per example paper, all marked draft, dated 2026-12-15.
+**What it holds here:** One row per example paper, all marked draft, dated 2026-12-20.
 **Question it answers:** What papers exist, and which ones are current?
 
 | File | Paper | Status | Version | Last changed |
 |---|---|---|---|---|
-| `decisions.md` | Decision notes | Draft example | n/a | 2026-12-15 |
-| `glossary.md` | Word list | Draft example | n/a | 2026-12-15 |
-| `BRD.md` | Business paper | Draft example | 0.1.0 | 2026-12-15 |
-| `MRD.md` | Market paper | Draft example | 0.1.0 | 2026-12-15 |
-| `validation-feedback.md` | Simulated feedback result (optional, India only) | Draft example with sample numbers | n/a | 2026-12-15 |
-| `PRD.md` | Product paper | Draft example | 0.1.0 | 2026-12-15 |
-| `FRD.md` | Feature rules | Draft example | 0.1.0 | 2026-12-15 |
-| `SRS.md` | System rules | Draft example | 0.1.0 | 2026-12-15 |
-| `UIRD.md` | Screen rules | Draft example | 0.1.0 | 2026-12-15 |
-| `design.md` | Design system | Draft example | 0.1.0 | 2026-12-15 |
-| `SDD.md` | Software design | Draft example | 0.1.0 | 2026-12-15 |
-| `TSD.md` | Technical paper | Draft example | 0.1.0 | 2026-12-15 |
-| `RFC-001-hosting.md` | Hosting choice proposal | Draft example with sample decision | n/a | 2026-12-15 |
-| `TERMS_OF_SERVICE.md` | Terms sample | Sample draft only, needs a lawyer | 0.0.1 | 2026-12-15 |
-| `PRIVACY_POLICY.md` | Privacy sample | Sample draft only, needs a lawyer | 0.0.1 | 2026-12-15 |
+| `decisions.md` | Decision notes | Draft example | n/a | 2026-12-20 |
+| `glossary.md` | Word list | Draft example | n/a | 2026-12-20 |
+| `BRD.md` | Business paper | Draft example | 0.1.0 | 2026-12-20 |
+| `MRD.md` | Market paper | Draft example | 0.1.0 | 2026-12-20 |
+| `validation-feedback.md` | Simulated feedback result (optional, India only) | Draft example with sample numbers | n/a | 2026-12-20 |
+| `PRD.md` | Product paper | Draft example | 0.1.0 | 2026-12-20 |
+| `FRD.md` | Feature rules | Draft example | 0.1.0 | 2026-12-20 |
+| `SRS.md` | System rules | Draft example | 0.1.0 | 2026-12-20 |
+| `UIRD.md` | Screen rules | Draft example | 0.1.0 | 2026-12-20 |
+| `design.md` | Design system | Draft example | 0.1.0 | 2026-12-20 |
+| `SDD.md` | Software design | Draft example | 0.1.0 | 2026-12-20 |
+| `TSD.md` | Technical paper | Draft example | 0.1.0 | 2026-12-20 |
+| `RFC-001-hosting.md` | Hosting choice proposal | Draft example with sample decision | n/a | 2026-12-20 |
+| `TERMS_OF_SERVICE.md` | Terms sample | Sample draft only, needs a lawyer | 0.0.1 | 2026-12-20 |
+| `PRIVACY_POLICY.md` | Privacy sample | Sample draft only, needs a lawyer | 0.0.1 | 2026-12-20 |
 
 ## How to use these examples
 

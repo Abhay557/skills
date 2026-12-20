@@ -2,9 +2,10 @@
 
 Status: Draft example
 Version: 0.1.0
-Last changed: 2026-12-15
+Last changed: 2026-12-20
 Source: Owner answers on 2026-12-15
 Linked papers: MRD, PRD, decisions.md
+Open questions: listed at the end of this paper
 
 ## What this paper is
 

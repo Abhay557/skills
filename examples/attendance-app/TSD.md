@@ -2,8 +2,10 @@
 
 Status: Draft example
 Version: 0.1.0
-Last changed: 2026-12-15
+Last changed: 2026-12-20
+Source: SDD design, RFC-001-hosting decision, SRS quality needs
 Linked papers: SDD, RFC-001-hosting, SRS
+Open questions: listed at the end of this paper
 
 ## What this paper is
 

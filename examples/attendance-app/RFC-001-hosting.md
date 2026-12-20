@@ -1,9 +1,12 @@
 # RFC-001: Where to Host ClassMark
 
 Status: Draft example, decision filled in for learning
+Last changed: 2026-12-20
 Date opened: 2026-12-15
 Decided by: owner, in this example
+Source: TSD hosting need, SRS needs NFR-001 and NFR-006
 Linked papers: TSD section 1, SRS NFR-001 and NFR-006, decisions.md
+Open questions: listed at the end of this paper
 
 ## What this paper is
 

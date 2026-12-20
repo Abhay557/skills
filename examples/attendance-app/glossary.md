@@ -1,7 +1,10 @@
 # Glossary: ClassMark
 
 Status: Draft example
-Last changed: 2026-12-15
+Last changed: 2026-12-20
+Source: Words as used in BRD, PRD, FRD, and UIRD
+Linked papers: BRD, PRD, FRD, UIRD
+Open questions: none kept in this file. Each paper keeps its own list at its end
 
 ## What this paper is
 

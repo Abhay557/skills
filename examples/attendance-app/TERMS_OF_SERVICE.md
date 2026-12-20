@@ -1,9 +1,12 @@
 # Terms of Service: ClassMark (Sample Draft)
 
 Status: SAMPLE DRAFT ONLY. Not a real legal paper. A lawyer must write and check the real one.
+Mark: NEEDS A LAWYER TO CHECK
 Version: 0.0.1 sample
-Last changed: 2026-12-15
+Last changed: 2026-12-20
+Source: Sample lines only. Real answers needed from the owner
 Linked papers: PRIVACY_POLICY.md, SRS, decisions.md
+Open questions: listed at the end of this paper
 
 ## What this paper is
 

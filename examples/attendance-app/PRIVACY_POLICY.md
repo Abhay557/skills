@@ -1,9 +1,12 @@
 # Privacy Policy: ClassMark (Sample Draft)
 
 Status: SAMPLE DRAFT ONLY. Not a real legal paper. A lawyer must write and check the real one.
+Mark: NEEDS A LAWYER TO CHECK
 Version: 0.0.1 sample
-Last changed: 2026-12-15
+Last changed: 2026-12-20
+Source: SRS NFR-005, FRD report rules, sample lines only
 Linked papers: SRS NFR-005, TERMS_OF_SERVICE.md
+Open questions: listed at the end of this paper
 
 ## What this paper is
 
@@ -44,3 +47,4 @@ Linked papers: SRS NFR-005, TERMS_OF_SERVICE.md
 
 - OQ-20: Can the admin export student data at any time? FRD assumes yes for reports, but bulk export rules need a decision.
 - OQ-21: Who at ClassMark can open a school account for support, and how is that logged?
+- OQ-22: Ask a lawyer how India's Digital Personal Data Protection Act, 2023 applies to the school and student data ClassMark takes, and what the current rules say. Do not guess the rules in this paper.
