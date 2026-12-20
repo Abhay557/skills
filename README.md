@@ -1,8 +1,8 @@
 # Blueprint Skill
 
-Blueprint is a skill file for AI coding agents. It tells the agent how to start a project in a proper way, instead of jumping straight into code and making things up.
+Blueprint is a skill for AI coding agents, kept in the `blueprint/` folder. It tells the agent how to start a project in a proper way, instead of jumping straight into code and making things up.
 
-The full rules are in [skill.md](skill.md). This README is only a short guide.
+The full rules are in [blueprint/SKILL.md](blueprint/SKILL.md). This README is only a short guide, and it matches Blueprint skill version 1.2.0.
 
 ## The problem it fixes
 
@@ -21,10 +21,12 @@ Blueprint stops this by making the agent write things down first.
 1. The agent checks the folder first. It looks for code, existing papers such as PRD and BRD, and Git status.
 2. It works out what stage the project is in: new idea, prototype, started but not written down, or already documented.
 3. If papers are missing, it asks simple questions in small rounds. Questions cover the idea, users, market, business type such as B2B or B2C, place based limits, money, time, and risks.
-4. It also asks about the user: age range if the user wants to say, studies, and technical knowledge. This is only so explanations match the user's level.
+4. It asks about the user first (Round 0): their technical knowledge and roughly how many years, whether they have made or sold a product before, and how they want things explained. This sets how deep explanations go. It does not ask for age or studies.
 5. It writes papers in a `/docs` folder. These papers decide what is true for the project.
 6. It checks Git and makes sure there is a private online repo, so work is not lost.
 7. After each step, it gives a short summary in a table and asks for the user's OK before moving on.
+
+If the idea is being tested for the India market, it may suggest an optional run of 100 to 200 made up Indian expert agents. See [blueprint/references/india-simulated-feedback.md](blueprint/references/india-simulated-feedback.md).
 
 ## Papers it creates in `/docs`
 
@@ -47,7 +49,7 @@ Blueprint stops this by making the agent write things down first.
 | `docs/PRIVACY_POLICY.md` | Draft privacy rules for personal data. Needs a lawyer to check |
 | `docs/README.md` | List of all papers with status and last changed date |
 
-For a small prototype, only a few papers are made: `decisions.md`, `glossary.md`, a short PRD, and a short `design.md` if there are screens. More papers are added as the project grows.
+Tiny projects (weekend or hackathon) make only two papers: `decisions.md` and a one page PRD with problem, user, main flow, and in and out lists. A prototype makes a few more: `decisions.md`, `glossary.md`, a short PRD, and a short `design.md` if there are screens. More papers are added as the project grows.
 
 ## Main rules for the agent
 
@@ -60,7 +62,10 @@ For a small prototype, only a few papers are made: `decisions.md`, `glossary.md`
 
 ## How to use it
 
-Copy the skill into your agent's skills folder and turn it on for project work. If your agent expects the standard layout, put the file at `blueprint/SKILL.md` with the same content. The name inside the file is already set to `blueprint`.
+1. Copy the whole `blueprint/` folder into your agent's skills folder. Keep the folder name `blueprint`. The folder holds `SKILL.md`, the `references/` folder, and the `evals/` folder.
+2. Turn the skill on for project work. The name inside `SKILL.md` is already set to `blueprint`.
+
+Copying only `SKILL.md` breaks the links to `references/`. Rounds 2 to 5 of the interview, the India simulated feedback steps, and the legal draft notes live in those reference files, and `SKILL.md` points to them.
 
 Once it is on, just start a project the normal way, for example:
 
@@ -74,6 +79,8 @@ The agent should then check the folder first, show what it found, and ask its fi
 
 | File | What it is |
 |---|---|
-| `skill.md` | The blueprint skill itself. This is the file agents read |
+| `blueprint/SKILL.md` | The blueprint skill itself, version 1.2.0. This is the main file agents read |
+| `blueprint/references/` | Extra files the skill links to: `interview.md` (Rounds 2 to 5), `india-simulated-feedback.md` (India simulated feedback run), and `legal-drafts.md` (Terms and Privacy drafts) |
+| `blueprint/evals/tests.md` | Tests for the skill: sample prompts and what a correct first reply must contain |
 | `README.md` | This guide |
 | `examples/` | Filled example papers for a made up school attendance app, plus a guide that explains each paper. Start at [examples/README.md](examples/README.md) |
