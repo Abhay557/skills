@@ -20,8 +20,8 @@ Blueprint stops this by making the agent write things down first.
 
 1. The agent checks the folder first. It looks for code, existing papers such as PRD and BRD, and Git status.
 2. It works out what stage the project is in: new idea, prototype, started but not written down, or already documented.
-3. If papers are missing, it asks simple questions in small rounds. Questions cover the idea, users, market, business type such as B2B or B2C, place based limits, money, time, and risks.
-4. It asks about the user first (Round 0): their technical knowledge and roughly how many years, whether they have made or sold a product before, and how they want things explained. This sets how deep explanations go. It does not ask for age or studies.
+3. It asks about the user first (Round 0): their technical knowledge and roughly how many years, whether they have made or sold a product before, and how they want things explained. This sets how deep explanations go. It does not ask for age or studies.
+4. If papers are missing, it asks simple questions in small rounds. Questions cover the idea, users, market, business type such as B2B or B2C, place based limits, money, time, and risks.
 5. It writes papers in a `/docs` folder. These papers decide what is true for the project.
 6. It checks Git and makes sure there is a private online repo, so work is not lost.
 7. After each step, it gives a short summary in a table and asks for the user's OK before moving on.
